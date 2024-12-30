@@ -36,6 +36,27 @@
     }
   }
   
+  @layer utilities {
+    .section {
+      @apply flex md:flex-row flex-col py-6 sm:py-16;
+    }
+  
+    .section-reverse {
+      @apply flex md:flex-row flex-col-reverse py-6 sm:py-16;
+    }
+  
+    .section-img-reverse {
+      @apply flex-1 flex justify-center items-center md:mr-10 mr-0 md:mt-0 mt-10 relative;
+    }
+  
+    .section-img {
+      @apply flex-1 flex justify-center items-center md:ml-10 ml-0 md:mt-0 mt-10 relative;
+    }
+  
+    .section-info {
+      @apply flex-1 flex flex-col justify-center items-start;
+    }
+  }
 
 :root {
     --black-gradient: linear-gradient(
