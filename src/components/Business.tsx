@@ -15,6 +15,7 @@ const FeatureCard = ({
 }) => {
   return (
     <div
+    id="features"
       className={classNames(
         "feature-card flex flex-row p-6 rounded-3xl",
         index === features.length - 1 ? "mb-6" : "mb-0"

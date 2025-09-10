@@ -33,7 +33,7 @@ const Footer = () => {
       <div className="w-full flex justify-between items-center md:flex-row flex-col pt-6 border-t-[1px] border-t-[#3F3E45]">
         <p className="font-poppins font-normal text-base leading-7 text-white">Copyright &copy; {new Date().getFullYear().toString()} HooBank. All Rights Reserved.</p>
         <div className="flex flex-row mt-6 md:mt-0">
-        {socialMedia.map((social, index) => (
+        {socialMedia.map((social) => (
           <img
             key={social.id}
             src={social.icon}
